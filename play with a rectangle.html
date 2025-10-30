@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            text-align: center;
+        }
+        .RECTANGLE{
+            border: 1px solid black;
+            
+            
+            width: 300px;
+            height: 200px;
+            margin: auto;
+        }
+        .buttons{
+            padding: 20px;
+            width: 200px;
+            margin: auto;
+        }
+        button{
+            background-color: aqua;
+            color: rgb(4, 4, 65);
+            font-size: 22px;
+            font-family: cursive;
+        }
+        
+    </style>
+
+</head>
+<body>
+<h1>MAKE CHANGES TO THE RECTANGLE</h1>  
+<div class="RECTANGLE"></div>  
+<div class="buttons">
+    <button onclick="changetoCircle()">make circle</button>
+        <button onclick="hide()">hide</button>
+            <button onclick="show()">show</button>
+            <button onclick="dashed()">dashed</button>
+            <button onclick="dotted()">dotted</button>
+            <button onclick="solid()">solid</button>
+            
+</div>
+<script>
+let x = document.querySelector('.RECTANGLE')
+function changetoCircle(){
+    x.style.borderRadius="50%"
+}
+function hide(){
+    x.style.display='none'
+}
+function show(){
+    x.style.display="block"
+}
+x.onmouseenter=function(){
+    x.style.background="blue"
+}
+x.onmouseout=function(){
+    x.style.background="white"
+}
+function dashed(){
+    x.style.border="dashed"
+}
+function dotted(){
+    x.style.border="dotted red"
+}
+    function solid() {
+        x.style.border = "solid"
+    }
+</script>
+</body>
+</html>
